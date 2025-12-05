@@ -5,9 +5,9 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "app": "node index.js",
+    "app": "node app.js",
     "k6": "k6 run testes/k6/primeiroScript.js",
-    "k6:dash": "cross-env K6_WEB_DASHBOARD=true k6 run testes/k6/primeiroScript.js"
+    "k6:dash": "cross-env K6_WEB_DASHBOARD=true K6_WEB_PERIOD=2s k6 run testes/k6/primeiroScript.js"
   },
   "repository": {
     "type": "git",
@@ -27,5 +27,8 @@
     "jsonwebtoken": "^9.0.2",
     "swagger-jsdoc": "^6.2.8",
     "swagger-ui-express": "^5.0.1"
+  },
+  "devDependencies": {
+    "cross-env": "^10.1.0"
   }
 }
